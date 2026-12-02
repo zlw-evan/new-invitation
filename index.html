@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf3">
+  <meta name="description" content="12 月 5 日的上海邀约。从世博会博物馆到双子山，再去后滩看落日。">
+  <title>和你去看上海的落日</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#day">跳到行程</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#home">一封上海来信</a>
+      <nav aria-label="页面导航">
+        <a href="#day">行程</a><a href="#route">路线</a><a href="#note">留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="home">
+    <section class="hero" aria-labelledby="title">
+      <p class="season">上海 · 滨江</p>
+      <h1 id="title"><span>和你去看</span><span>上海的落日</span></h1>
+      <p class="date"><time datetime="2026-12-05">2026 年 12 月 5 日</time><span>星期六</span><span>上海</span></p>
+      <figure class="cover">
+        <img src="assets/maple-cover.webp" alt="淡彩插画。红枫下，两个人沿着黄浦江散步，远处是夕阳中的上海天际线。">
+      </figure>
+    </section>
+
+    <div class="day-grid">
+      <section class="agenda" id="day" aria-labelledby="day-title">
+        <h2 id="day-title">行程</h2>
+        <ol class="timeline">
+          <li>
+            <div class="when"><time datetime="2026-12-05T10:15+08:00">10:15</time><span>到站</span></div>
+            <div class="event"><h3>上海南站</h3><p class="tag">出站碰头 · 打车去世博会博物馆</p></div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2026-12-05T10:40+08:00">10:40</time><span>约到馆</span></div>
+            <div class="event"><h3>世博会博物馆</h3><p class="tag">克里姆林宫瑰宝 · 免费免预约</p><a class="text-link" href="https://whlyj.sh.gov.cn/wbzx/20261124/d15429cdb77449bf838b475de4e84061.html" target="_blank" rel="noopener noreferrer">展讯</a></div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2026-12-05T12:30+08:00">12:30</time><span>午餐</span></div>
+            <div class="event"><h3>松鹤楼苏式汤面</h3><p class="tag">博荟广场 B2 · 中山南一路 788 号</p><a class="text-link" href="https://www.songhelou.net/page/contacts/index.php" target="_blank" rel="noopener noreferrer">门店</a></div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2026-12-05T14:00+08:00">14:00</time><span>登高</span></div>
+            <div class="event"><h3>双子山</h3><p class="tag">13 号线过江一站 · 登主峰</p></div>
+          </li>
+          <li class="sunset">
+            <div class="when"><time datetime="2026-12-05T16:20+08:00">16:20</time><span>日落</span></div>
+            <div class="event"><h3>后滩 · 我们去江边走走</h3><p class="tag">沿芦苇走到江边 · 约 16:51 日落</p></div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2026-12-05T18:00+08:00">18:00</time><span>晚餐</span></div>
+            <div class="event">
+              <h3>前滩晚餐</h3>
+              <fieldset class="dinner" id="dinner">
+                <legend class="sr-only">选择前滩晚餐餐厅</legend>
+                <div class="choice">
+                  <label><input type="radio" name="dinner" value="otf" checked><span class="choice-text"><strong>OTF Sicilia 假日餐厅(全国首店)</strong><span>西餐 · 前滩太古里</span></span></label>
+                  <a class="text-link" href="https://www.dianping.com/shop/G4alGisDnnA1zwWI" target="_blank" rel="noopener noreferrer">点评</a>
+                </div>
+                <div class="choice">
+                  <label><input type="radio" name="dinner" value="mango"><span class="choice-text"><strong>mango tree芒果树餐厅(前滩太古里店)</strong><span>泰国菜 · 前滩太古里石区 L4</span></span></label>
+                  <a class="text-link" href="https://www.dianping.com/shop/k3xpuSgoD9lfbMOs" target="_blank" rel="noopener noreferrer">点评</a>
+                </div>
+                <div class="choice">
+                  <label><input type="radio" name="dinner" value="nanli"><span class="choice-text"><strong>南里山房·新淮扬菜(晶耀前滩店)</strong><span>淮扬菜 · 晶耀前滩</span></span></label>
+                  <a class="text-link" href="https://www.dianping.com/shop/H4OnyBxIdZPDrLMp" target="_blank" rel="noopener noreferrer">点评</a>
+                </div>
+              </fieldset>
+            </div>
+          </li>
+          <li>
+            <div class="when"><span class="flexible-time">饭后</span><span>回程</span></div>
+            <div class="event">
+              <h3>回上海南站</h3>
+              <p class="tag">东方体育中心坐 11 号线 · 徐家汇换 1 号线</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <aside class="route" id="route" aria-labelledby="route-title">
+        <div class="map-head"><h2 id="route-title">今天走的路</h2><span id="map-kind">线路图</span></div>
+        <div class="map" id="map">
+          <canvas id="map-canvas" aria-hidden="true"></canvas>
+          <div id="map-pins" aria-label="沿途站点"></div>
+          <div class="map-controls" aria-label="地图视图">
+            <button type="button" id="map-plus" aria-label="放大">+</button>
+            <button type="button" id="map-minus" aria-label="缩小">−</button>
+            <button type="button" id="map-reset" aria-label="切换全程或世博范围">全程</button>
+          </div>
+        </div>
+        <p class="map-selection" id="map-selection" aria-live="polite">世博会博物馆</p>
+        <ul class="legs" id="legs" aria-label="分段导航"></ul>
+        <p class="map-foot">点站点看位置，点路段去高德。连线为示意。</p>
+      </aside>
+    </div>
+
+    <section class="reply" id="note" aria-labelledby="note-title">
+      <h2 id="note-title">还想加点什么？</h2>
+      <form id="note-form" data-endpoint="https://formsubmit.co/ajax/9ae3dcdcec279ca417183e86a4f3c9cc">
+        <label class="sr-only" for="message">想去的地方、想做的事，或者一句想说的话</label>
+        <textarea id="message" name="message" rows="3" maxlength="240" placeholder="想去的地方、想做的事，或者一句想说的话"></textarea>
+        <div class="form-bottom">
+          <button type="submit" id="reply-submit">确认并发送</button>
+        </div>
+        <p id="status" role="status"></p>
+        <label class="copy-fallback" id="copy-fallback" hidden>选中复制<textarea id="copy-text" readonly rows="3"></textarea></label>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>12.05 · 周六见</p>
+    <p class="imagery-credit" id="imagery-credit" lang="en" hidden><a href="https://www.esri.com/" target="_blank" rel="noopener noreferrer"> </a> <a href="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer" target="_blank" rel="noopener noreferrer"> </a></p>
+  </footer>
+  <div class="falling-leaves" id="falling-leaves" aria-hidden="true"></div>
+  <audio id="background-music" autoplay loop>
+    <source src="assets/dreaming.mp3" type="audio/mpeg">
+  </audio>
+  <script src="assets/site.js"></script>
+</body>
+</html>
